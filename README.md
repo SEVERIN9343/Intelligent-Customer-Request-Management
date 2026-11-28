@@ -106,7 +106,7 @@ flowchart TD
 
 ## Workflow n8n
 
-![Workflow de gestion des demandes clients](assets/screenshots/workflow-demandes-clients.png)
+![Workflow de gestion des demandes clients](assets/screenshots/workflow-demandes-clients.png.JPG)
 
 Le workflow est organisé en six blocs fonctionnels et comporte 30 éléments selon le rapport d'anonymisation.
 

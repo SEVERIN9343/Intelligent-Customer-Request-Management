@@ -8,7 +8,7 @@ Le rapport d'anonymisation indique la conservation de 30 éléments dans le work
 
 ## Architecture globale
 
-[Consulter le schéma global](assets/architecture/architecture-global.md)
+[Consulter le schéma global](../assets/architecture/architecture-globale.md)
 
 ## Flux détaillé
 
